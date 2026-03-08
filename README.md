@@ -1,19 +1,19 @@
 # codex-skills
 
-Shareable Codex skills collected from a local Codex setup.
+这是一个用于分享 Codex skills 的仓库，内容来自本地 Codex 环境中可见的 skills。
 
-## Repository layout
+## 仓库结构
 
-- `skills/`: visible skills copied from `~/.codex/skills`
-- `scripts/sync_skills.sh`: re-sync local skills into this repository
+- `skills/`：从 `~/.codex/skills` 复制过来的可见 skills
+- `scripts/sync_skills.sh`：把本机 skills 重新同步到这个仓库的脚本
 
-## Sync rules
+## 同步规则
 
-- Hidden/system directories are not copied
-- Runtime caches and bundled weights are excluded
-- Existing skill folders in this repository are updated in place
+- 不复制隐藏目录和系统目录
+- 不包含运行时缓存和模型权重等大文件
+- 仓库中已有的 skill 目录会被原地更新
 
-## Usage
+## 使用方法
 
 ```bash
 ./scripts/sync_skills.sh
