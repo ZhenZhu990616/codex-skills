@@ -1,0 +1,4 @@
+interface:
+  display_name: "Real-ESRGAN Upscale"
+  short_description: "AI-upscale images beside originals"
+  default_prompt: "Upscale one or more images with Real-ESRGAN. By default save each result beside its original."

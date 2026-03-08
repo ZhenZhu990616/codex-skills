@@ -1,0 +1,4 @@
+interface:
+  display_name: "Video Wallpaper Frame"
+  short_description: "Pick one static wallpaper frame"
+  default_prompt: "Extract one good static wallpaper frame from a short video and save the PNG beside the source video."

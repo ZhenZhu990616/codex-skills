@@ -1,0 +1,7 @@
+interface:
+  display_name: "MinerU Local"
+  short_description: "Convert local PDFs into agent-ready Markdown bundles."
+  default_prompt: "Use $mineru-local to convert a local PDF into agent-ready Markdown and JSON on this Mac."
+
+policy:
+  allow_implicit_invocation: true
